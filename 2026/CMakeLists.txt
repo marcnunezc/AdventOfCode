@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.16)
-set (CMAKE_CXX_STANDARD 20)
+set (CMAKE_CXX_STANDARD 23)
 
 project(aoc26)
 
@@ -9,5 +9,6 @@ include_directories(include)
 include_directories(Day01)
 include_directories(Day02)
 include_directories(Day03)
+include_directories(Day04)
 
 add_executable(aoc26 src/main.cpp)
